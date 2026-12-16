@@ -5,7 +5,6 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
-# Flux RSS publics de bons plans / tech / conso (faciles à modifier ou compléter)
 RSS_FEEDS = [
     "https://feeds.feedburner.com/TheVerge",
     "https://www.frandroid.com/feed",
@@ -75,11 +74,11 @@ Ta mission :
 
 Réponds UNIQUEMENT avec un JSON valide de la forme :
 {{"deals": [ ... ]}}
-Sans texte avant ni après, sans balises ```json.
+Sans texte avant ni après, sans balises json.
 """
 
     endpoint = (
-        "[https://generativelanguage.googleapis.com/v1beta/models/](https://generativelanguage.googleapis.com/v1beta/models/)"
+        "https://generativelanguage.googleapis.com/v1beta/models/"
         f"gemini-2.5-flash:generateContent?key={api_key}"
     )
     payload = {
