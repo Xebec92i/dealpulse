@@ -62,16 +62,16 @@ Voici une liste d'articles bruts récupérés via RSS :
 Ta mission :
 1. Garde au maximum 12 éléments pertinents (bons plans, promos, remises, produits intéressants).
 2. Pour chaque élément gardé, renvoie un objet avec :
-   - "cat": une des clés exactes suivantes : "hightech", "electromenager", "maison", "mode"
-   - "catText": le libellé exact correspondant :
-       * "hightech" -> "High-Tech & Gaming"
-       * "electromenager" -> "Électroménager"
-       * "maison" -> "Maison & Bricolage"
-       * "mode" -> "Mode & Vêtements"
-   - "title": un titre court et clair en français
-   - "now": le prix ou la mention de promo (ex: "299 €", "-30 %", ou "Voir l'offre" si aucun prix n'est précisé)
-   - "old": ancien prix si connu (ex: "399 €"), sinon ""
-   - "url": l'URL exacte fournie dans les données brutes
+  - "cat": une des clés exactes suivantes : "hightech", "electromenager", "maison", "mode"
+  - "catText": le libellé exact correspondant :
+    - "hightech" -> "High-Tech & Gaming"
+    - "electromenager" -> "Électroménager"
+    - "maison" -> "Maison & Bricolage"
+    - "mode" -> "Mode & Vêtements"
+  - "title": un titre court et clair en français
+  - "now": le prix ou la mention de promo (ex: "299 €", "-30 %", ou "Voir l'offre" si aucun prix n'est précisé)
+  - "old": ancien prix si connu (ex: "399 €"), sinon ""
+  - "url": l'URL exacte fournie dans les données brutes
 
 Réponds UNIQUEMENT avec un JSON valide de la forme :
 {{"deals": [ ... ]}}
